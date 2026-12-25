@@ -18,7 +18,8 @@ I specialize in **Software Craftsmanship**, applying **SOLID principles**, **des
 | Azure Fundamentals (AZ-900) | Microsoft | Aug 2026 | [Verify](https://learn.microsoft.com/api/credentials/share/es-mx/marcosjesusriosduran-4079/B3A63E878689261C?sharingId=469A4AE0D907CE33) |
 
 **Studies & Training**
-- AWS Academy Graduate - Machine Learning Foundations
+- [AWS Academy Graduate - Machine Learning Foundations](https://www.credly.com/badges/9d60c860-15f1-4948-8729-6c737dd6436e/public_url)
+- [AWS Academy Graduate - Machine Learning Foundations](https://www.credly.com/badges/9d60c860-15f1-4948-8729-6c737dd6436e/public_url)
 
 *"The code is the medium, solving problems with solid architecture is the goal."*
 
